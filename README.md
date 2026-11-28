@@ -21,6 +21,8 @@ UI end-to-end tests of **[OWASP Juice Shop](https://github.com/juice-shop/juice-
 Material shop, with Playwright Test and TypeScript. They follow real user journeys, from search to order history,
 in five browsers and devices. On top of that they check accessibility, visual regression and performance budgets.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                                                                                                                                                                 |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | OWASP Juice Shop v20.3.0 (third-party, open source), in Docker                                                                                                                                                                                                                                                                                                                  |
