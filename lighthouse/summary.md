@@ -4,22 +4,22 @@
 
 | Page | Score | LCP | FCP | TBT | CLS |
 |---|---:|---:|---:|---:|---:|
-| home | 95 | 🟢 1.22 s | 🟢 0.85 s | 🟢 0 ms | 🟢 0.075 |
-| search | 98 | 🟢 1.13 s | 🟢 0.69 s | 🟢 5 ms | 🟢 0.039 |
-| login | 97 | 🟢 1.13 s | 🟢 0.70 s | 🟢 14 ms | 🟢 0.016 |
+| home | 96 | 🟢 1.25 s | 🟢 0.69 s | 🟢 45 ms | 🟢 0.073 |
+| search | 97 | 🟢 1.16 s | 🟢 0.70 s | 🟢 37 ms | 🟢 0.039 |
+| login | 97 | 🟢 1.21 s | 🟢 0.72 s | 🟢 59 ms | 🟢 0.018 |
 
 ### mobile
 
 | Page | Score | LCP | FCP | TBT | CLS |
 |---|---:|---:|---:|---:|---:|
-| home | 68 | 🟡 6.59 s | 🟡 3.46 s | 🟢 112 ms | 🟢 0.065 |
-| search | 68 | 🟡 5.56 s | 🟡 3.46 s | 🟢 194 ms | 🟢 0.065 |
-| login | 70 | 🟡 5.24 s | 🟡 3.47 s | 🟢 193 ms | 🟢 0.035 |
+| home | 64 | 🟡 6.66 s | 🟡 3.46 s | 🟡 246 ms | 🟢 0.065 |
+| search | 59 | 🟡 5.71 s | 🟡 3.47 s | 🟡 456 ms | 🟢 0.065 |
+| login | 61 | 🟡 5.55 s | 🟡 3.48 s | 🟡 425 ms | 🟢 0.035 |
 
 ### Interaction to Next Paint (user flow)
 
-🟢 **INP 82 ms** (median of 3: 86, 82, 80 ms; target 200, ceiling 300)
+🟢 **INP 118 ms** (median of 3: 118, 117, 123 ms; target 200, ceiling 300)
 
-Slowest interaction: `div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched` — Input delay 1 ms, Processing duration 61 ms, Presentation delay 20 ms
+Slowest interaction: `div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched` — Input delay 0 ms, Processing duration 89 ms, Presentation delay 29 ms
 
 🟢 meets the Core Web Vitals target · 🟡 misses the target, within the ceiling · 🔴 over the ceiling (the build fails)
