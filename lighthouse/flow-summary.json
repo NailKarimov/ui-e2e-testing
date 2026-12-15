@@ -2,51 +2,51 @@
  "target": 200,
  "ceiling": 300,
  "median": {
-  "run": 3,
-  "inp": 92.543,
-  "tbt": 25.201000000000022,
+  "run": 2,
+  "inp": 84.193,
+  "tbt": 16.79300000000012,
   "cls": 0.06275879153935991,
   "parts": [
-   "Input delay 0 ms",
-   "Processing duration 71 ms",
-   "Presentation delay 22 ms"
+   "Input delay 1 ms",
+   "Processing duration 62 ms",
+   "Presentation delay 21 ms"
   ],
   "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
  },
  "runs": [
   {
    "run": 1,
-   "inp": 85.409,
-   "tbt": 17.755999999999858,
+   "inp": 85.468,
+   "tbt": 16.240000000000236,
    "cls": 0.06275879153935991,
    "parts": [
     "Input delay 0 ms",
-    "Processing duration 63 ms",
-    "Presentation delay 22 ms"
+    "Processing duration 65 ms",
+    "Presentation delay 20 ms"
    ],
    "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
   },
   {
    "run": 2,
-   "inp": 93.936,
-   "tbt": 25.31800000000021,
+   "inp": 84.193,
+   "tbt": 16.79300000000012,
    "cls": 0.06275879153935991,
    "parts": [
-    "Input delay 0 ms",
-    "Processing duration 70 ms",
-    "Presentation delay 23 ms"
+    "Input delay 1 ms",
+    "Processing duration 62 ms",
+    "Presentation delay 21 ms"
    ],
    "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
   },
   {
    "run": 3,
-   "inp": 92.543,
-   "tbt": 25.201000000000022,
+   "inp": 81.747,
+   "tbt": 12.884999999999764,
    "cls": 0.06275879153935991,
    "parts": [
-    "Input delay 0 ms",
-    "Processing duration 71 ms",
-    "Presentation delay 22 ms"
+    "Input delay 1 ms",
+    "Processing duration 61 ms",
+    "Presentation delay 20 ms"
    ],
    "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
   }
