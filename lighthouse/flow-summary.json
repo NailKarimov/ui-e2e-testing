@@ -2,51 +2,51 @@
  "target": 200,
  "ceiling": 300,
  "median": {
-  "run": 1,
-  "inp": 86.18,
-  "tbt": 19.827999999999975,
+  "run": 3,
+  "inp": 79.967,
+  "tbt": 14.932999999999993,
   "cls": 0.06275879153935991,
   "parts": [
    "Input delay 0 ms",
-   "Processing duration 66 ms",
-   "Presentation delay 20 ms"
+   "Processing duration 61 ms",
+   "Presentation delay 19 ms"
   ],
   "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
  },
  "runs": [
   {
    "run": 1,
-   "inp": 86.18,
-   "tbt": 19.827999999999975,
+   "inp": 81.039,
+   "tbt": 16.277000000000044,
    "cls": 0.06275879153935991,
    "parts": [
     "Input delay 0 ms",
-    "Processing duration 66 ms",
-    "Presentation delay 20 ms"
-   ],
-   "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
-  },
-  {
-   "run": 2,
-   "inp": 84.724,
-   "tbt": 19.019000000000233,
-   "cls": 0.06275879153935991,
-   "parts": [
-    "Input delay 0 ms",
-    "Processing duration 65 ms",
+    "Processing duration 62 ms",
     "Presentation delay 19 ms"
    ],
    "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
   },
   {
+   "run": 2,
+   "inp": 77.883,
+   "tbt": 10.458000000000084,
+   "cls": 0.06275879153935991,
+   "parts": [
+    "Input delay 1 ms",
+    "Processing duration 59 ms",
+    "Presentation delay 18 ms"
+   ],
+   "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
+  },
+  {
    "run": 3,
-   "inp": 86.675,
-   "tbt": 20.388000000000375,
+   "inp": 79.967,
+   "tbt": 14.932999999999993,
    "cls": 0.06275879153935991,
    "parts": [
     "Input delay 0 ms",
-    "Processing duration 67 ms",
-    "Presentation delay 20 ms"
+    "Processing duration 61 ms",
+    "Presentation delay 19 ms"
    ],
    "node": "div.search-area > app-mat-search-bar#searchQuery > div.search-container > input.ng-untouched"
   }
